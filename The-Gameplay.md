@@ -1,5 +1,3 @@
-# Gameplay
-
 ## Contents:
 * Rules
 * General Meta-structure
@@ -33,38 +31,34 @@
 > Frames are 2 parallel bars that exist in front of the game environment. They can be manipulated by using Frame Scaling, Frame Rotation and Recentring. Frames act as solid geometry and can be interacted with by the Player, Enemies or other Objects under the effects of Colouring.
 
 **Frame Scaling**
-Frame Scaling allows you to adjust how far apart the Frames are from one another. This is achieved by using the Scroll Wheel. You can also adjust the Frames in increments by holding in the Snapping button while scrolling or by toggling it.
-
-If the Frame Scaling passes an undefined threshold, Focus is activated. Focus is deactivated if the Frame Scaling returns to a value less than the undefined threshold.
+> Frame Scaling allows you to adjust how far apart the Frames are from one another. This is achieved by using the Scroll Wheel. You can also adjust the Frames in increments by holding in the Snapping button while scrolling or by toggling it. If the Frame Scaling passes an undefined threshold, Focus is activated. Focus is deactivated if the Frame Scaling returns to a value less than the undefined threshold.
 
 **Frame Rotation**
-Frame Rotation allows you to adjust the rotation of the Frames. This is achieved by moving the Mouse whilst holding Right Click. You can also rotate the Frames in increments by holding the Snapping button while dragging or by toggling it.
+> Frame Rotation allows you to adjust the rotation of the Frames. This is achieved by moving the Mouse whilst holding Right Click. You can also rotate the Frames in increments by holding the Snapping button while dragging or by toggling it.
 
 **Recentring**
-Recentring allows you to adjust the Pivot of the Frames. This is achieved by moving the Mouse whilst holding Left Click. The Frames move in relation to the Pivot. You can also move the Frames in increments by holding the Snapping button while dragging or by toggling it.
-
-After letting go of Left Click, A Flash is triggered at the location of the Pivot.
+> Recentring allows you to adjust the Pivot of the Frames. This is achieved by moving the Mouse whilst holding Left Click. The Frames move in relation to the Pivot. You can also move the Frames in increments by holding the Snapping button while dragging or by toggling it. After letting go of Left Click, A Flash is triggered at the location of the Pivot.
 
 **Enemies**
-Found during gameplay are Enemies who take various forms, They will kill Vincent if he touches them. Enemies can sometimes be avoided but will usually require disposing of. Some Enemies could be killed by a Flash, whereas others will need to be killed by Crushing.
+> Found during gameplay are Enemies who take various forms, They will kill Vincent if he touches them. Enemies can sometimes be avoided but will usually require disposing of. Some Enemies could be killed by a Flash, whereas others will need to be killed by Crushing.
 
 **Snapping**
-Snapping allows you to adjust the frames by preset increments. This is to help with players who may struggle to align the bars correctly for various puzzles. Snapping can be performed while using any frame adjustment method by holding Shift or by toggling it on with Middle Click.
+> Snapping allows you to adjust the frames by preset increments. This is to help with players who may struggle to align the bars correctly for various puzzles. Snapping can be performed while using any frame adjustment method by holding Shift or by toggling it on with Middle Click.
 
 **Focus**
-Focus allows certain Objects in the Background be activated. These Background Objects have some sort of direct effect on something in the Foreground. These Objects will deactivate if Focus is disabled. Focus is triggered using Frame Scaling.
+> Focus allows certain Objects in the Background be activated. These Background Objects have some sort of direct effect on something in the Foreground. These Objects will deactivate if Focus is disabled. Focus is triggered using Frame Scaling.
 
 **Flash**
-Flash allows certain light powered Objects to be activated. Light powered Objects may become deactivated if they remain beneath the Frame for a period of time. Flash can also be used as a way of disposing of certain Enemies. A Flash is triggered at the location of the Pivot when the player completes a Recentre.
+> Flash allows certain light powered Objects to be activated. Light powered Objects may become deactivated if they remain beneath the Frame for a period of time. Flash can also be used as a way of disposing of certain Enemies. A Flash is triggered at the location of the Pivot when the player completes a Re-center.
 
 **Colouring**
-The Player can Colour certain Objects by pressing Space. When an Object is Coloured it can interact with the Frames. The player can disable Colouring on an Object to return it to its previous state.
+> The Player can Colour certain Objects by pressing Space. When an Object is Coloured it can interact with the Frames. The player can disable Colouring on an Object to return it to its previous state.
 
 **Crushing**
-Crushing allows the Player to destroy certain Objects, Enemies or themselves. This is achieved when the Player / Object / Enemy is squished between 2 surfaces. IE: A solid wall and a Frame.
+> Crushing allows the Player to destroy certain Objects, Enemies or themselves. This is achieved when the Player / Object / Enemy is squished between 2 surfaces. IE: A solid wall and a Frame.
 
 **Objects**
-Objects refers to a series of Level elements that can be found in the game. These are usually Objects that can be Triggered, Toggled or Charged, usually by using another mechanic such as Flash or Focus. Some Objects may be hard mounted and some are rigid bodies affected by physics. Some Objects are tools to assist with traversal, such as a crate or key. Some Objects can trigger things such as Gates or Locks.
+> Objects refers to a series of Level elements that can be found in the game. These are usually Objects that can be Triggered, Toggled or Charged, usually by using another mechanic such as Flash or Focus. Some Objects may be hard mounted and some are rigid bodies affected by physics. Some Objects are tools to assist with traversal, such as a crate or key. Some Objects can trigger things such as Gates or Locks.
 
 A list of Objects currently planned are as follows.
 
