@@ -2,5 +2,5 @@
 
 Exposure is a puzzle platformer featuring fourth-wall breaking photography techniques.
 
-![Untitled-1 (2)](https://user-images.githubusercontent.com/65806916/164957079-7365f477-edfd-4246-809e-2f5100066058.png)
+![Logothing](https://user-images.githubusercontent.com/65806916/164957171-878a8891-a96e-458b-8e06-8de8e7a4e66d.png)
 
