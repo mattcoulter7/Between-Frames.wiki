@@ -6,5 +6,5 @@ The game engages the players in various puzzles through the character's perspect
 Maybe talk about the story aim here? Or maybe give its own section above branding?
 
 
-PG rating, 12 and over (Young teens to middle age adults). [[This is because too the aesthetic of the game has a cartoon-like feel rather than realism, but the puzzles it contains are enjoyable for many ages.]]
+PG rating, 12 and over (Young teens to middle age adults).
 Older members - story and potential relatability in addition to the above
