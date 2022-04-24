@@ -1,5 +1,5 @@
 
-# Schedule:
+# SCHEDULE:
 We have split the entire semester into bi-weekly sprints namely prototypes, which enable us to provide a finished prototype at the end of the semester.
 # TEAMS:
 To make sure all work is done properly, and the timeline is maintained all members of the group have been arranged into teams namely as follows:
