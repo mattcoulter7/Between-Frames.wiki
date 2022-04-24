@@ -6,7 +6,7 @@ To make sure all work is done properly, and the timeline is maintained all membe
 * Programming Team: Matt, Goshen
 * Design and Management Team: Hari, Tony
 * Modeling Team: Jackson, James
-* Composers Team: Emeroo, Goshen
+* Composers Team: Emery, Goshen
 # TIMELINE:
 ![schedule](https://user-images.githubusercontent.com/83809290/164958021-e51a3e0b-dd2f-4a21-aa36-1208e79a1cf1.png)
 ![schedule 2](https://user-images.githubusercontent.com/83809290/164958025-780db352-042b-4c7f-a702-5656187c4a41.png)
