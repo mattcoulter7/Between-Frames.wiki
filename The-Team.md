@@ -7,5 +7,5 @@ The development team is composed of individuals with varying backgrounds and exp
 * **Matt Coulter**: Lead Programmer
 * **Goshen Telan**: Sound Design, Programming
 * **James Radcliffe**: Environmental Modeling, Animation
-* E**mery Barker**: Music Composer
+* **Emery Barker**: Music Composer
 
