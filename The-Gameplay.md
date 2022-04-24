@@ -1,6 +1,5 @@
 # Contents:
 * [Rules](#rules)
-* General Meta-structure
 * Core gameplay mechanics
 > * [Frames](#frames)
 > * [Frame Scaling](#frame-scaling)
