@@ -1,5 +1,4 @@
-![Logothing](https://user-images.githubusercontent.com/65806916/164957171-878a8891-a96e-458b-8e06-8de8e7a4e66d.png)
-
+![Exposure Logo2](https://user-images.githubusercontent.com/101544626/164960967-e33341e6-8a08-4a7e-98d1-60c45ae2a9d8.png)
 _Exposure_ is a puzzle platformer featuring fourth-wall breaking photography techniques.
 
 
