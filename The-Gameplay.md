@@ -6,6 +6,7 @@
 > * [Frame Rotation](#frame-rotation)
 > * [Recentring](#recentring)
 > * [Snapping](#snapping)
+> * [Filter](#filter)
 > * [Focus](#focus)
 
 * Secondary Mechanics
@@ -51,7 +52,10 @@ Players have infinite lives and can attempt a Stage as many times as they’d li
 ### Snapping
 > Snapping allows you to adjust the frames by preset increments. This is to help with players who may struggle to align the bars correctly for various puzzles. Snapping can be performed while using any frame adjustment method by holding Shift or by toggling it on with Middle Click.
 
-### Focus
+### Filter
+> Work in progress... 'Filters' objects on the screen based on colour to enable/disable them from being affected by cinematic bars.
+
+### Focus (pending)
 > Focus allows certain Objects in the Background be activated. These Background Objects have some sort of direct effect on something in the Foreground. These Objects will deactivate if Focus is disabled. Focus is triggered using Frame Scaling.
 
 ### Flash
