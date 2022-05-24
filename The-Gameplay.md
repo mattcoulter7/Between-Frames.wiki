@@ -4,7 +4,7 @@
 > * [Frames](#frames)
 > * [Frame Scaling](#frame-scaling)
 > * [Frame Rotation](#frame-rotation)
-> * [Recentring](#recentring)
+> * [Panning](#panning)
 > * [Snapping](#snapping)
 > * [Filter](#filter)
 > * [Focus](#focus)
@@ -38,7 +38,7 @@ Players have infinite lives and can attempt a Stage as many times as they’d li
 # Core Gameplay Mechanics
 
 ### Frames
-> Frames are 2 parallel bars that exist in front of the game environment. They can be manipulated by using Frame Scaling, Frame Rotation and Recentring. Frames act as solid geometry and can be interacted with by the Player, Enemies or other Objects under the effects of Colouring.
+> Frames are 2 parallel bars that exist in front of the game environment. They can be manipulated by using Frame Scaling, Frame Rotation and Panning. Frames act as solid geometry and can be interacted with by the Player, Enemies or other Objects under the effects of Colouring.
 
 ### Frame Scaling
 > Frame Scaling allows you to adjust how far apart the Frames are from one another. This is achieved by using the Scroll Wheel. You can also adjust the Frames in increments by holding in the Snapping button while scrolling or by toggling it. If the Frame Scaling passes an undefined threshold, Focus is activated. Focus is deactivated if the Frame Scaling returns to a value less than the undefined threshold.
@@ -46,8 +46,8 @@ Players have infinite lives and can attempt a Stage as many times as they’d li
 ### Frame Rotation
 > Frame Rotation allows you to adjust the rotation of the Frames. This is achieved by moving the Mouse whilst holding Right Click. You can also rotate the Frames in increments by holding the Snapping button while dragging or by toggling it.
 
-### Recentring
-> Recentring allows you to adjust the Pivot of the Frames. This is achieved by moving the Mouse whilst holding Left Click. The Frames move in relation to the Pivot. You can also move the Frames in increments by holding the Snapping button while dragging or by toggling it. After letting go of Left Click, A Flash is triggered at the location of the Pivot.
+### Panning
+> Panning allows you to adjust the Pivot of the Frames. This is achieved by moving the Mouse whilst holding Left Click. The Frames move in relation to the Pivot. You can also move the Frames in increments by holding the Snapping button while dragging or by toggling it. After letting go of Left Click, A Flash is triggered at the location of the Pivot.
 
 ### Snapping
 > Snapping allows you to adjust the frames by preset increments. This is to help with players who may struggle to align the bars correctly for various puzzles. Snapping can be performed while using any frame adjustment method by holding Shift or by toggling it on with Middle Click.
