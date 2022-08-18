@@ -3,14 +3,14 @@ _Exposure_ is a puzzle platformer featuring fourth-wall breaking photography tec
 
 
 ## Table of Contents
-* [Home Page](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki)
-* [The Team](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/The-Team)
-* [Our Platform](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/Platform)
-* [Gameplay Contents](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/The-Gameplay)
-* [Development Schedule](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/Schedule)
-* [Brand Identity & Target Audience](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/Brand-Identity-and-Intended-Audience)
-* [Process Documentation](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/Process-Documentation)
-* [Developer Docs](https://github.com/mattcoulter7/SWE40001-Prototypes/wiki/Developer-Docs)
+* [Home Page](./Home)
+* [The Team](./The-Team)
+* [Our Platform](./Platform)
+* [Gameplay Contents](./The-Gameplay)
+* [Development Schedule](./Schedule)
+* [Brand Identity & Target Audience](./Brand-Identity-and-Intended-Audience)
+* [Process Documentation](./Process-Documentation)
+* [Developer Docs](./Developer-Docs)
 
 
 
