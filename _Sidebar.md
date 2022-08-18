@@ -1,2 +1,8 @@
-# My menu
-* [Home][home]
+* [Home Page](./Home)
+* [The Team](./The-Team)
+* [Our Platform](./Platform)
+* [Gameplay Contents](./The-Gameplay)
+* [Development Schedule](./Schedule)
+* [Brand Identity & Target Audience](./Brand-Identity-and-Intended-Audience)
+* [Process Documentation](./Process-Documentation)
+* [Developer Docs](./Developer-Docs)
